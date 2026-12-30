@@ -1,0 +1,9 @@
+{
+  "name": "nexus-discord-bot",
+  "version": "1.0.0",
+  "description": "NEXUS - purple and blue Discord server utility bot",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "deploy": "node src/deploy-commands.js" },
+  "engines": { "node": ">=18.17.0" },
+  "dependencies": { "discord.js": "^14.19.3", "dotenv": "^16.4.7" }
+}
